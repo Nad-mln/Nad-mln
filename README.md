@@ -17,11 +17,13 @@ You can use the website to generate badges: https://shields.io/
 **Talking about Personal Stuffs:**
 
 <!-- Any image aligned to the right. Beware the width -->
-<img width="55%" align="right" alt="Github" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
+<a>
+    <img width="20%" align="right" alt="AI Engineer Avatar" src="./Développeuse entourée d’icônes technologiques.png" />
+  </a>
 
-- 👨🏽‍💻 I’m currently working on ;
+- 👨🏽‍💻 I’m currently working on [Cap: a job application tracking platform](https://github.com/Nad-mln/cap-candidatures.git) ;
 - 📒 I’m currently learning Python 
-- 👯 I’m looking to collaborate on [Handle Path Oz](https://github.com/onimur/handle-path-oz) 🤝;
+- 👯 I’m looking to collaborate as a full stack developper on any project;
 - 💬 Ask me about anything, I am happy to help;
 - 📫 How to reach me: nnad3805@gmail.com;
 
@@ -31,9 +33,7 @@ You can use the website to generate badges: https://shields.io/
 You can use this api: https://github.com/anuraghazra/github-readme-stats
 -->
 <p>
-  <a href="https://github.com/onimur/handle-path-oz">
-    <img width="55%" align="right" alt="Onimur's github stats" src="https://github-readme-stats.vercel.app/api?username=onimur&show_icons=true&hide_border=true" />
-  </a>
+  
 
   <!-- Your languages and tools. Be careful with the alignment. 
   You can use this sites to get logos: https://www.vectorlogo.zone or https://simpleicons.org/
