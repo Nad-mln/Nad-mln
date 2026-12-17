@@ -1,5 +1,5 @@
 <!-- Your title -->
-## Hi, I'm Nadège Anakana , a Software Developer & Aspiring AI Engineer ✨.
+## Hi, I'm Nadège Anakana , a Software Developer & Aspiring AI Engineer ✨
 
 <!-- Your badges
 You can use the website to generate badges: https://shields.io/
